@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330">
+  <defs>
+    <marker id="pa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="798" height="328" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="58" font-size="26" font-weight="700" fill="#0f172a">STIVAN</text>
+    <text x="40" y="84" font-size="15" fill="#64748b">Startup Idea Validation &amp; Analysis Platform</text>
+    <rect x="640" y="36" width="120" height="28" rx="14" fill="#f5f3ff" stroke="#c4b5fd"/>
+    <text x="700" y="55" font-size="12" font-weight="600" fill="#6d28d9" text-anchor="middle">Live on Render</text>
+    <g fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.5">
+      <rect x="40" y="140" width="140" height="56" rx="10"/>
+      <rect x="220" y="140" width="140" height="56" rx="10"/>
+      <rect x="410" y="110" width="170" height="52" rx="10"/>
+      <rect x="410" y="180" width="170" height="52" rx="10"/>
+      <rect x="610" y="140" width="160" height="56" rx="10"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="110" y="164" font-size="14" font-weight="600" fill="#1e1b4b">Idea input</text>
+      <text x="110" y="182" font-size="12" fill="#64748b">Text + market data</text>
+      <text x="290" y="164" font-size="14" font-weight="600" fill="#1e1b4b">Express API</text>
+      <text x="290" y="182" font-size="12" fill="#64748b">JWT auth · REST</text>
+      <text x="495" y="132" font-size="14" font-weight="600" fill="#1e1b4b">Scoring engine</text>
+      <text x="495" y="149" font-size="12" fill="#64748b">8 weighted dimensions</text>
+      <text x="495" y="202" font-size="14" font-weight="600" fill="#1e1b4b">AI analyst</text>
+      <text x="495" y="219" font-size="12" fill="#64748b">Gemini · GPT-4 · RAG</text>
+      <text x="690" y="164" font-size="14" font-weight="600" fill="#1e1b4b">Full report</text>
+      <text x="690" y="182" font-size="12" fill="#64748b">Score · SWOT · roadmap</text>
+    </g>
+    <g stroke="#7c3aed" stroke-width="1.6" marker-end="url(#pa)">
+      <line x1="180" y1="168" x2="218" y2="168"/>
+      <line x1="360" y1="168" x2="408" y2="138"/>
+      <line x1="360" y1="168" x2="408" y2="204"/>
+      <line x1="580" y1="136" x2="608" y2="160"/>
+      <line x1="580" y1="206" x2="608" y2="178"/>
+    </g>
+    <text x="40" y="258" font-size="13" fill="#475569">+ Advisor chatbot · Socket.IO community feed · OTP password reset</text>
+    <g fill="#f1f5f9">
+      <rect x="40" y="276" width="60" height="28" rx="14"/>
+      <rect x="110" y="276" width="74" height="28" rx="14"/>
+      <rect x="194" y="276" width="74" height="28" rx="14"/>
+      <rect x="278" y="276" width="78" height="28" rx="14"/>
+      <rect x="366" y="276" width="86" height="28" rx="14"/>
+      <rect x="462" y="276" width="92" height="28" rx="14"/>
+    </g>
+    <g font-size="12" fill="#334155" text-anchor="middle">
+      <text x="70" y="295">React</text>
+      <text x="147" y="295">Node.js</text>
+      <text x="231" y="295">Express</text>
+      <text x="317" y="295">MongoDB</text>
+      <text x="409" y="295">Socket.IO</text>
+      <text x="508" y="295">Gemini API</text>
+    </g>
+  </g>
+</svg>
